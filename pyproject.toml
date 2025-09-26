@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anime-recommender"
+version = "0.1.0"
+description = "Anime Recommender - LLMOps Project"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "chromadb>=1.1.0",
+  "langchain>=0.3.27",
+  "langchain-community>=0.3.30",
+  "langchain-groq>=0.3.8",
+  "langchain-huggingface>=0.3.1",
+  "pandas>=2.3.2",
+  "python-dotenv>=1.1.1",
+  "sentence-transformers>=5.1.1",
+  "streamlit>=1.50.0",
+]
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["anime_recommender*"]
+exclude = ["tests*"]
+
+# If you need non-Python files at runtime, uncomment and list them:
+# [tool.setuptools.package-data]
+# anime_recommender = ["templates/*.html", "assets/*"]
+# [tool.setuptools]
+# include-package-data = true
